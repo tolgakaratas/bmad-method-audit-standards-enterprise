@@ -1,0 +1,27 @@
+docs/tutorials/first-iso-audit.md
+  364f1037e3775e3e 20
+docs/index.md
+  364f1037e3775e3e 10,46-49,55-66,70-74
+docs/tutorials/quickstart.md
+  364f1037e3775e3e 207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.3",
+  "base_commit_sha": "81552f8aa0d1ab198982919cb730e21252f62c68",
+  "prompts": {
+    "364f1037e3775e3e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ea97321-5646-4056-a7d4-4afc246cb20e",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Tolga Karatas <tolgakaratas@gmail.com>",
+      "messages": [],
+      "total_additions": 24,
+      "total_deletions": 24,
+      "accepted_lines": 24,
+      "overriden_lines": 0
+    }
+  }
+}
