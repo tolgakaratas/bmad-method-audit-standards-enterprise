@@ -1,0 +1,13 @@
+module,phase,name,code,sequence,workflow-file,command,required,agent,options,description,output-location,outputs
+audit,2-planning,Create StRS,CS,10,_bmad/audit/workflows/auditor/create-strs/workflow.yaml,bmad_audit_create-strs,false,audit,Create Mode,ISO 29148 Clause 7 StRS,audit_artifacts,strs document
+audit,2-planning,Enrich PRD,EP,20,_bmad/audit/workflows/auditor/enrich-prd/workflow.yaml,bmad_audit_enrich-prd,false,audit,Create Mode,Add ISO 29148 sections to PRD,audit_artifacts,enriched prd
+audit,2-planning,Validate PRD ISO,VP,30,_bmad/audit/workflows/auditor/validate-prd-iso/workflow.yaml,bmad_audit_validate-prd-iso,false,audit,Validate Mode,Validate PRD against ISO 29148,audit_artifacts,validation report
+audit,3-solutioning,Create SyRS,SY,10,_bmad/audit/workflows/auditor/create-syrs/workflow.yaml,bmad_audit_create-syrs,false,audit,Create Mode,ISO 29148 Clause 8 SyRS,audit_artifacts,syrs document
+audit,3-solutioning,Enrich Epics,EE,20,_bmad/audit/workflows/auditor/enrich-epics/workflow.yaml,bmad_audit_enrich-epics,false,audit,Create Mode,Add traceability to epics,audit_artifacts,enriched epics
+audit,3-solutioning,RTM,RT,30,_bmad/audit/workflows/auditor/rtm/workflow.yaml,bmad_audit_rtm,false,audit,Create Mode,Requirements Traceability Matrix,audit_artifacts,rtm document
+audit,3-solutioning,Quality Gate,QG,40,_bmad/audit/workflows/auditor/quality-gate/workflow.yaml,bmad_audit_quality-gate,false,audit,Validate Mode,Phase-transition quality gate,audit_artifacts,gate report
+audit,3-solutioning,Cross-Doc Validation,CV,50,_bmad/audit/workflows/auditor/cross-document-validation/workflow.yaml,bmad_audit_cross-document-validation,false,audit,Validate Mode,Cross-document consistency,audit_artifacts,consistency report
+audit,4-implementation,Change Management,CM,10,_bmad/audit/workflows/auditor/change-management/workflow.yaml,bmad_audit_change-management,false,audit,Create Mode,Formal change control,audit_artifacts,change requests
+audit,4-implementation,ISO Readiness,IR,20,_bmad/audit/workflows/auditor/iso-readiness/workflow.yaml,bmad_audit_iso-readiness,false,audit,Validate Mode,ISO 29148 readiness assessment,audit_artifacts,readiness report
+audit,anytime,Compliance Audit,CA,10,_bmad/audit/workflows/auditor/compliance-audit/workflow.yaml,bmad_audit_compliance-audit,false,audit,Validate Mode,Multi-standard compliance assessment,audit_artifacts,compliance report
+audit,anytime,Standards Dashboard,SD,20,_bmad/audit/workflows/auditor/standards-dashboard/workflow.yaml,bmad_audit_standards-dashboard,false,audit,Create Mode,Compliance status dashboard,audit_artifacts,dashboard

@@ -1,0 +1,26 @@
+{
+  "name": "bmad-method-audit-standards-enterprise",
+  "version": "1.0.0",
+  "description": "Standards Auditor for compliance, security auditing, traceability, and multi-standard governance - BMAD Method Enterprise Module",
+  "author": "Denomas Audit Automation",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bmad-code-org/bmad-method-audit-standards-enterprise"
+  },
+  "keywords": [
+    "bmad",
+    "audit",
+    "compliance",
+    "iso-29148",
+    "requirements-engineering",
+    "quality-assurance",
+    "standards",
+    "traceability",
+    "owasp",
+    "security"
+  ],
+  "files": [
+    "src/"
+  ]
+}

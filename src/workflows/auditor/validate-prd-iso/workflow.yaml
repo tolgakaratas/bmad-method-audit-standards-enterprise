@@ -1,0 +1,23 @@
+name: auditor-validate-prd-iso
+description: "Validate PRD against ISO 29148 Clause 9 with per-requirement scoring and compliance report"
+author: "BMad"
+
+config_source: "{project-root}/_bmad/audit/config.yaml"
+output_folder: "{config_source}:output_folder"
+audit_artifacts: "{config_source}:audit_artifacts"
+audit_active_standards: "{config_source}:audit_active_standards"
+audit_enforcement_level: "{config_source}:audit_enforcement_level"
+user_name: "{config_source}:user_name"
+communication_language: "{config_source}:communication_language"
+document_output_language: "{config_source}:document_output_language"
+date: system-generated
+
+bmm_config: "{project-root}/_bmad/bmm/config.yaml"
+planning_artifacts: "{bmm_config}:planning_artifacts"
+implementation_artifacts: "{bmm_config}:implementation_artifacts"
+product_knowledge: "{bmm_config}:product_knowledge"
+
+installed_path: "{project-root}/_bmad/audit/workflows/auditor/validate-prd-iso"
+instructions: "{installed_path}/instructions.md"
+
+web_bundle: false

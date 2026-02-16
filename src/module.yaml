@@ -1,0 +1,53 @@
+code: audit
+name: "Audit Standards Enterprise"
+header: "Audit Standards Enterprise: compliance auditing, quality governance, and standards enforcement"
+subheader: "Multi-standard compliance framework starting with ISO 29148, extensible to OWASP, SOC 2, ISO 27001, CMMI, and beyond"
+description: "Standards Auditor for requirements compliance, security auditing, traceability, quality gates, and multi-standard governance"
+default_selected: false
+
+audit_artifacts:
+  prompt: "Where should audit and compliance artifacts be stored?"
+  default: "{output_folder}/audit-artifacts"
+  result: "{project-root}/{value}"
+
+audit_active_standards:
+  prompt:
+    - "Which compliance standards should be actively enforced?"
+    - "Active standards will have ALL checklists rigorously applied with zero tolerance."
+  default: "iso-29148"
+  result: "{value}"
+  single-select:
+    - value: "iso-29148"
+      label: "ISO 29148 Only - Requirements Engineering (Recommended for start)"
+    - value: "iso-29148,owasp"
+      label: "ISO 29148 + OWASP - Requirements + Application Security"
+    - value: "all-available"
+      label: "All Available Standards - Maximum compliance coverage"
+    - value: "custom"
+      label: "Custom Selection - I'll configure manually"
+
+audit_enforcement_level:
+  prompt: "How strictly should compliance be enforced?"
+  default: "strict"
+  result: "{value}"
+  single-select:
+    - value: "strict"
+      label: "Strict - Zero tolerance, every checklist item mandatory (Recommended)"
+    - value: "advisory"
+      label: "Advisory - Report findings but allow proceeding with waivers"
+
+post-install-notes: |
+  Audit Standards Enterprise installed successfully.
+
+  Getting Started:
+    1. Load the Audit agent: type 'audit' or select Tolga from party mode
+    2. EP (Enrich PRD) to add ISO 29148 sections to existing PRD
+    3. CS (Create StRS) for stakeholder requirements
+    4. IR (ISO Readiness) for comprehensive compliance audit
+    5. CA (Compliance Audit) for multi-standard assessment
+
+  ENFORCEMENT: Active standards have ALL checklists applied with zero tolerance.
+  Change active standards via audit config or re-run install.
+
+directories:
+  - "{audit_artifacts}"

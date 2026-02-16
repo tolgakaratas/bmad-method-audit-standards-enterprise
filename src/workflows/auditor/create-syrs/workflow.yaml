@@ -1,0 +1,23 @@
+name: auditor-create-syrs
+description: "Create an ISO 29148 Clause 8 compliant System Requirements Specification (SyRS) through collaborative step-by-step requirements engineering"
+author: "BMad"
+
+config_source: "{project-root}/_bmad/audit/config.yaml"
+output_folder: "{config_source}:output_folder"
+audit_artifacts: "{config_source}:audit_artifacts"
+audit_active_standards: "{config_source}:audit_active_standards"
+audit_enforcement_level: "{config_source}:audit_enforcement_level"
+user_name: "{config_source}:user_name"
+communication_language: "{config_source}:communication_language"
+document_output_language: "{config_source}:document_output_language"
+date: system-generated
+
+bmm_config: "{project-root}/_bmad/bmm/config.yaml"
+planning_artifacts: "{bmm_config}:planning_artifacts"
+product_knowledge: "{bmm_config}:product_knowledge"
+
+installed_path: "{project-root}/_bmad/audit/workflows/auditor/create-syrs"
+instructions: "{installed_path}/instructions.md"
+validation: "{installed_path}/checklist.md"
+
+web_bundle: false
