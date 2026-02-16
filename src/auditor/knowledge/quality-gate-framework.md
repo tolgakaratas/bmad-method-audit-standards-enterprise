@@ -239,7 +239,7 @@ Each gate review produces a formal gate report with the following structure:
 
 ## 7. TEA Integration at QG-3
 
-QG-3 includes a dedicated **TEA (Test Estimation Agent) gate** that validates test readiness before implementation begins.
+QG-3 includes a dedicated **TEA (Test Engineering Architect) gate** that validates test readiness before implementation begins.
 
 ### 7.1 TEA Gate Requirements
 

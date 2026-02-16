@@ -85,7 +85,7 @@ Traceability coverage is measured as the percentage of requirements at one level
 | **StRS to SyRS** | > 90% | Some stakeholder needs may be deferred to future phases, but the vast majority must be addressed at the system level. |
 | **SyRS to PRD** | > 90% | System requirements should be substantially covered by software requirements. Hardware-only requirements may not map. |
 | **PRD to Stories** | > 95% | Nearly every software requirement must be decomposed into implementable stories. Only architectural constraints may lack story mapping. |
-| **Stories to Tests** | > 80% | Integration with the TEA (Test Estimation Agent) framework. Non-functional stories and infrastructure stories may have lower direct test coverage. |
+| **Stories to Tests** | > 80% | Integration with the TEA (Test Engineering Architect) framework. Non-functional stories and infrastructure stories may have lower direct test coverage. |
 
 ### 3.2 Coverage Calculation
 
