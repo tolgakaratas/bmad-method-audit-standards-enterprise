@@ -17,7 +17,7 @@ A PRD alone covers roughly 30-40% of what ISO 29148 requires. This tutorial walk
 - How to perform a comprehensive ISO readiness assessment with a 0-100 score
 
 :::note[Before You Start]
-This tutorial takes 30-45 minutes. You need BMAD Method installed with a PRD (`PRD.md`) already created in your `planning_artifacts` directory. If you completed the [Quickstart](/tutorials/quickstart), you already have ASE installed and can skip Step 1. Node.js 18+ is required.
+This tutorial takes 30-45 minutes. You need BMAD Method installed with a PRD (`PRD.md`) already created in your `planning_artifacts` directory. If you completed the [Quickstart](./quickstart.md), you already have ASE installed and can skip Step 1. Node.js 18+ is required.
 :::
 
 :::tip[Quick Path]

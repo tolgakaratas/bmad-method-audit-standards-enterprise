@@ -204,7 +204,7 @@ By default, audit outputs go to `{output_folder}/audit-artifacts/`. You can chan
 
 - **GitHub Issues**: [bmad-method-audit-standards-enterprise/issues](https://github.com/bmad-code-org/bmad-method-audit-standards-enterprise/issues)
 - **Workflow menu**: Type `audit` to reload the agent and see all available workflows
-- **Full walkthrough**: Follow the [First ISO 29148 Audit](/tutorials/first-iso-audit) tutorial for the complete compliance journey
+- **Full walkthrough**: Follow the [First ISO 29148 Audit](./first-iso-audit.md) tutorial for the complete compliance journey
 
 :::tip[Key Takeaways]
 ASE enriches your existing documents rather than replacing them. Start with EP to add ISO 29148 sections, then VP to measure compliance. The two-letter trigger codes (EP, VP, CS, SY, RT, QG) are all you need to navigate the workflows. Strict enforcement is the default because when a standard says SHALL, it means SHALL.
